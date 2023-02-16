@@ -1,0 +1,11 @@
+Hi Fred,
+
+I wish that I can apply an execution time to the project of the infinite flexible cable.
+
+Well, Things are over about the resolution of the partial derivatives system of equations.
+
+Now, I can copy the code from the Matlab file to the Maple system of the MapleSim2021 or even the Maple2022.
+
+Best regards,
+
+Edern Ollivier.
