@@ -11,4 +11,3 @@ Best regards,
 Edern Ollivier.
 
 **Développement d'un simulateur pour la commande de systèmes mécaniques flexibles**
-Laboratoire d'automatique et de productique de l'Ecole des Mines de Nantes
